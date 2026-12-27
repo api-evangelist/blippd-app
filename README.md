@@ -64,5 +64,134 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Blippd is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://blippd.app/
+Blippd provides launch and sale alerts for video games across major platforms such as Nintendo eShop, Xbox, PlayStation, and Steam. Users receive push notifications the moment a game they follow launches or goes on sale, with detailed price and discount information. The service is free, ad‑free, and does not require an account to access public data via its website or supported AI assistants. It also offers a public API endpoint for read‑only queries about upcoming releases, price drops, and store availability.
+
+**Areas:** Company · Gaming · Alerts · Free · No-Ads
+
+## Blippd on APIs.io
+
+Everything profiled for Blippd is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/blippd-app/](https://apis.io/providers/blippd-app/)** — or go straight to one of the APIs or properties below.
+
+### APIs (5)
+
+- [Blippd Blippd Public API](https://apis.io/apis/blippd-app/blippd-app-blippd-public-api-api/) — The Blippd Public API API from Blippd, for blippd public api.
+- [Blippd Game API](https://apis.io/apis/blippd-app/blippd-app-game-api/) — The Game API from Blippd, for game.
+- [Blippd Launches API](https://apis.io/apis/blippd-app/blippd-app-launches-api/) — The Launches API from Blippd, for launches.
+- [Blippd Openapi.json API](https://apis.io/apis/blippd-app/blippd-app-openapi-json-api/) — The Openapi.json API from Blippd, for openapi.json.
+- [Blippd Upcoming API](https://apis.io/apis/blippd-app/blippd-app-upcoming-api/) — The Upcoming API from Blippd, for upcoming.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Blippd Agentic Access](https://apis.io/agentic-access/blippd-app/blippd-app-agentic-access/)
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [Game](https://apis.io/schemas/blippd-app/blippd-app-game/)
+- [Index](https://apis.io/schemas/blippd-app/blippd-app-index/)
+- [Launches](https://apis.io/schemas/blippd-app/blippd-app-launches/)
+- [Upcoming](https://apis.io/schemas/blippd-app/blippd-app-upcoming/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Blippd App Context](https://apis.io/jsonld/blippd-app/blippd-app-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Blippd API Rules](https://apis.io/rules/blippd-app/blippd-app-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Blippd Domain Security](https://apis.io/security/blippd-app/blippd-app-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://blippd.app/)
+- [Documentation](https://www.blippd.app/developers)
+- [API reference](https://www.blippd.app/api/public/v1/openapi.json)
+- [Support](https://www.blippd.app/support)
+- [Terms of service](https://www.blippd.app/terms)
+- [Privacy policy](https://www.blippd.app/privacy)
+
+## API Evangelist rating
+
+**Kin Score 40.3** — developing · rubric 0.43.0 · scored 2026-12-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.3 |
+| Contract quality | 55.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 20.9 |
+| Access clarity | 27.7 |
+
+**Agent readiness 26.7** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 14.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/blippd-app/](https://apis.io/providers/blippd-app/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Blippd: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/blippd-app/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
